@@ -1,6 +1,20 @@
 # CountZero Homebrew Tap
 
-Official Homebrew Casks for [count-zero.org](https://count-zero.org) desktop tools.
+Official Homebrew Formulas & Casks for [count-zero.org](https://count-zero.org) tools.
+
+## Neuromancer
+
+Install Neuromancer (macOS & Linux) for Antigravity CLI and Claude Code:
+
+```bash
+brew install CountZero-ono/tap/neuromancer
+```
+
+Upgrade to the latest release:
+
+```bash
+brew upgrade neuromancer
+```
 
 ## TagDeck
 
