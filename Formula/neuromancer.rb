@@ -1,8 +1,8 @@
 class Neuromancer < Formula
   desc "Zero-dependency Python 3 statusline HUD for Antigravity CLI and Claude Code"
   homepage "https://count-zero.org/neuromancer"
-  url "https://github.com/CountZero-ono/neuromancer/archive/refs/tags/v1.6.0.tar.gz"
-  sha256 "539588a29255ecdc4fd6cf0d701c569fe58b1e2d84a8b0e1a4a7b35d3cf1d075"
+  url "https://github.com/CountZero-ono/neuromancer/archive/refs/tags/v1.7.0.tar.gz"
+  sha256 "66eb5005ec5e0293184a6efc218ec00e503704df6c35509519f8d1d654287e14"
   license "MIT"
 
   def install
