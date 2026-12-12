@@ -1,6 +1,6 @@
 cask "tagdeck" do
-  version "1.0.0"
-  sha256 "d401e57de12a54164610573f42f71ad6de3918e2f226398986a7a6e186234514"
+  version "1.2.0"
+  sha256 "0808f818e59cb167d86c1c224858374112f8f06f94d57a2f7190fe3ccc557db7"
 
   url "https://github.com/CountZero-ono/tagdeck/releases/download/v#{version}/TagDeck-#{version}-macos-universal.dmg",
       verified: "github.com/CountZero-ono/tagdeck/"
